@@ -1,0 +1,184 @@
+nav{
+    background-color: goldenrod;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    list-style-type: none;
+
+}
+nav ul li{
+    margin: 0 20px 0 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color:aliceblue;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+
+nav ul li a:hover{
+    background-color: white;
+    color: black;
+}
+
+.hero-image{
+    background-image: url("https://cdn.pixabay.com/photo/2016/11/08/05/29/operation-1807543_1280.jpg");
+    background-size: cover;
+    height: 500px;
+    background-position: center;
+    margin-top: 20px;
+}
+.hero-text{
+    text-align: center;
+    position: relative;
+    top:50%;
+    font-size: 47px;
+    font-weight: bold;
+
+}
+
+footer{
+    text-align: center;
+    background-color: goldenrod;
+    color: white;
+    margin-top: 500px;
+    width: 100%;
+    padding: 5px;
+    position: relative;
+
+}
+
+.content{
+    color: black;
+    padding:  40px 20px;
+    margin-top: 30px;
+    text-align: center;  
+}
+
+.content p{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+    background-color: #ffffff;
+    font-weight: bold;
+    font-style: italic;
+    text-align: justify;
+    border-radius: 10px;
+    padding: 15px 20px;
+}
+    
+/* Start of About Page Styles */
+
+main{
+    background-color:whitesmoke;
+    padding: 20px;
+}
+
+#about-us h1{
+    text-align: center;
+    font-size: 28px;
+    color: goldenrod;
+}
+
+#about-us h2{
+    color: goldenrod;
+    font-size: 23px;
+    border-bottom: 2px solid black;
+}
+
+#about-us p, #about-us ul, #about-us ol {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+}
+
+/* Start of contact page styles */
+.container{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+.form{
+    flex: 1;
+    max-width: 400px;
+}
+.form-group{
+    margin-bottom: 15px;
+}
+.input input,textarea{
+    width: 100%;
+    padding: 8px;
+}
+input[type="submit"]{
+    padding: 10px 20px;
+    background-color: linen;
+    color: black;
+    border: none;
+}
+.map{
+    flex: 1;
+}
+.map iframe{
+    width: 100%;
+    height: 400px;
+}
+
+/* Table styles */
+.table-section{
+    max-width: 800px;
+    padding: 10px;
+    margin: 20px;
+}
+table{
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;   
+}
+thead th{
+    background: blanchedalmond;
+    padding: 6px;
+    text-align: left;
+    border-bottom: 2px solid black;
+}
+tbody td{
+    background: #F0E29E ;
+    padding: 0px;
+}
+.container{
+    max-width: 1000px;
+    padding: 20px;
+}
+.gallery{
+    max-width: 400px;
+    display: grid;
+    gap: 15px;
+    margin: 0 auto;
+    padding: 10px;
+}
+.gallery-item img{
+    width: 100%;
+    height: 130px;
+}
+
+.carousel-item img{
+    height: 500px;
+    padding: 20px;
+    width: 100%;
+    object-fit: cover;
+}
+.carousel-caption{
+    bottom: 40px;
+    text-align: center;
+}
+.custom-navbar{
+    background-color: black;
+    color: white;
+}
